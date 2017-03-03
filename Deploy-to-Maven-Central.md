@@ -1,4 +1,4 @@
-# Deploy to Maven Central
+Probably a not fully complete guide to add a repository to Maven Central
 
 ## Register on OSSRH
 If you don't have and account then create a new one: https://issues.sonatype.org/secure/Signup!default.jspa
