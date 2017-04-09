@@ -17,9 +17,9 @@ Edit you local .m2/settings.xml file and add your OSSRH credentials
 ```
 
 ## Issue a new repository request 
-In case your namespace is not registered on maven central you need to create a new issue (new project).  
-In order to enable the namespace you need to prove you are the corresponding domain owner.  
-Once the namespace is approved you are ready to go.
+1. In case your namespace is not registered on maven central you need to create a new issue (new project).  
+1. In order to enable the namespace you need to prove you are the corresponding domain owner.  
+1. Once the namespace is approved you are ready to go.
 
 ## Create GPG key pair
 For GPG signing install gpg2:
